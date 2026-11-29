@@ -422,3 +422,152 @@ a{
     z-index: 1;
 }
 
+/* Feature section */
+
+#feature {
+    background: #FFFDF7;
+    padding: 80px 40px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.feat-head {
+    font-size: 38px;
+    font-weight: 800;
+    color: #27243A;
+    margin-bottom: 15px;
+}
+
+.feat-sub {
+    color: #77718B;
+    font-size: 16px;
+    margin-bottom: 60px;
+}
+
+.timeline {
+    position: relative;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Center line */
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        #FF6B6B,
+        #6C63FF,
+        #48D6B5,
+        #FF8BD1
+    );
+}
+
+/* Timeline items */
+
+.timeline-item {
+    width: 50%;
+    position: relative;
+    padding: 0 25px 40px;
+    box-sizing: border-box;
+}
+
+.timeline-item.left {
+    left: 0;
+    text-align: right;
+}
+
+.timeline-item.right {
+    left: 50%;
+    text-align: left;
+}
+
+/* Cards */
+
+.timeline-card {
+    border: 1px solid #E5D9F7;
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 22px;
+    transition: 0.3s ease;
+}
+
+.timeline-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(108, 99, 255, 0.12);
+    border-color: #6C63FF;
+}
+
+.feat-date {
+    color: #6C63FF;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.timeline-card h3 {
+    font-size: 19px;
+    color: #27243A;
+    margin: 12px 0 8px;
+}
+
+.timeline-card h4 {
+    font-size: 13px;
+    color: #FF6B6B;
+    margin-bottom: 10px;
+}
+
+.timeline-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #77718B;
+}
+
+/* Timeline dots */
+
+.timeline-item::after {
+    content: "";
+    position: absolute;
+    top: 45px;
+    width: 13px;
+    height: 13px;
+    background: #FFFFFF;
+    border: 3px solid #6C63FF;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #6C63FF;
+    z-index: 2;
+}
+
+.timeline-item.left::after {
+    right: -7px;
+}
+
+.timeline-item.right::after {
+    left: -7px;
+}
+
+/* Button */
+
+.feat-btn {
+    margin-top: 25px;
+    background: #6C63FF;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 30px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.feat-btn:hover {
+    background: #5549E8;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(108, 99, 255, 0.3);
+}
