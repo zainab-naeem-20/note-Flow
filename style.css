@@ -425,7 +425,7 @@ a{
 /* Feature section */
 
 #feature {
-    background: #FFFDF7;
+    background: #FCE7F3;
     padding: 80px 40px;
     text-align: center;
     overflow: hidden;
@@ -434,7 +434,7 @@ a{
 .feat-head {
     font-size: 38px;
     font-weight: 800;
-    color: #27243A;
+    color: var(--text-primary);
     margin-bottom: 15px;
 }
 
@@ -458,7 +458,7 @@ a{
     top: 0;
     left: 50%;
     transform: translateX(-50%);
-    width: 2px;
+    width: 5px;
     height: 100%;
     background: linear-gradient(
         to bottom,
@@ -491,8 +491,8 @@ a{
 /* Cards */
 
 .timeline-card {
-    border: 1px solid #E5D9F7;
-    background: #FFFFFF;
+    border: 1px solid var(--pink);
+    background: var(--note-purple);
     border-radius: 16px;
     padding: 22px;
     transition: 0.3s ease;
@@ -500,12 +500,12 @@ a{
 
 .timeline-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(108, 99, 255, 0.12);
+    box-shadow: 0 10px 25px rgba(136, 18, 134, 0.12);
     border-color: #6C63FF;
 }
 
 .feat-date {
-    color: #6C63FF;
+    color: var(--text-primary);
     font-size: 12px;
     font-weight: 700;
 }
