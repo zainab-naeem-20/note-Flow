@@ -492,7 +492,7 @@ a{
 
 .timeline-card {
     border: 1px solid var(--pink);
-    background: var(--note-purple);
+    background: var(--note-yellow);
     border-radius: 16px;
     padding: 22px;
     transition: 0.3s ease;
@@ -502,6 +502,7 @@ a{
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(136, 18, 134, 0.12);
     border-color: #6C63FF;
+    background: var(--bg-hover);
 }
 
 .feat-date {
