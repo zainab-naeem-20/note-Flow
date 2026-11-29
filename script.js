@@ -6,5 +6,6 @@ window.addEventListener("load", ()=>{
 
     setTimeout( ()=> {
         preCont.style.display = "none";
+        document.body.classList.remove("loading");
     },3000);
 });

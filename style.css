@@ -122,6 +122,10 @@
   font-family: "Plus Jakarta Sans", sans-serif;
 }
 
+body.loading {
+    overflow: hidden;
+}
+
 /* preloader */
 
 .pre-cont{
@@ -141,6 +145,10 @@
   flex-direction: column;
   align-items: center;
   /* justify-content: space-evenly; */
+  position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
 }
 
 .pre-cont img{
@@ -491,8 +499,8 @@ a{
 /* Cards */
 
 .timeline-card {
-    border: 1px solid var(--pink);
-    background: var(--note-yellow);
+    border: 3px solid var(--pink);
+    background: var(--bg-hover);
     border-radius: 16px;
     padding: 22px;
     transition: 0.3s ease;
@@ -501,8 +509,8 @@ a{
 .timeline-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(136, 18, 134, 0.12);
-    border-color: #6C63FF;
-    background: var(--bg-hover);
+    border-color: var(--text-primary);
+    background: var(--note-purple);
 }
 
 .feat-date {
@@ -572,3 +580,5 @@ a{
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(108, 99, 255, 0.3);
 }
+
+/* Contact And Help Page */
