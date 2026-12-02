@@ -582,3 +582,17 @@ a{
 }
 
 /* Contact And Help Page */
+
+.contact-container{
+    background: url(./Images/download\ \(4\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 700px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+
