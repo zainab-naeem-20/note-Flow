@@ -575,14 +575,9 @@ a {
   box-shadow: 0 8px 20px rgba(108, 99, 255, 0.3);
 }
 
-
-/* ================================
-   CONTACT SECTION
-================================ */
-
 .contact-section {
   padding: 90px 7%;
-  background: #fce7f3;
+  background: #fbc9e5;
   position: relative;
   overflow: hidden;
 }
@@ -612,7 +607,7 @@ a {
 }
 
 .contact-heading h1 span {
-  color: #ff6b9d;
+  color: #d61354;
 }
 
 .contact-heading p {
@@ -639,9 +634,9 @@ a {
 .cont-left {
   background: linear-gradient(
     145deg,
-    #cfc4ff,
-    #ffcee9,
-    #ffe3b5
+    #a796f4,
+    #eb7eba,
+    #efcb8f
   );
   padding: 55px 45px;
   position: relative;
@@ -658,8 +653,9 @@ a {
 
 .cont-left > p {
   font-size: 15px;
+  font-weight: 600;
   line-height: 1.9;
-  color: #514b68;
+  color: #f7f6fb;
   max-width: 430px;
 }
 
@@ -706,33 +702,34 @@ a {
 }
 
 .email-icon {
-  background: #fff0a6;
+  background: #86741d;
 }
 
 .support-icon {
-  background: #bdf3e4;
+  background: #78f5d1;
 }
 
 .heart-icon {
-  background: #ffc9e8;
+  background: #ffb4df;
 }
 
 .detail-item h4 {
   font-size: 15px;
-  color: #27243a;
+  color: #07070b;
   margin-bottom: 5px;
 }
 
 .detail-item p {
   font-size: 13px;
-  color: #77718b;
+  color: #efebfc;
+  font-weight: 700;
 }
 
 .cont-bottom-text {
   margin-top: 45px;
-  font-size: 13px;
+  font-size: 18px;
   font-weight: 700;
-  color: #6c63ff;
+  color: #0e0889;
 }
 
 
@@ -762,8 +759,6 @@ a {
   margin-bottom: 30px;
 }
 
-
-/* Form */
 
 .form-group {
   display: flex;
@@ -810,7 +805,6 @@ a {
 }
 
 
-/* Send Button */
 
 .send-btn {
   width: 100%;
@@ -846,11 +840,6 @@ a {
   font-size: 12px;
   margin-top: 18px;
 }
-
-
-/* ================================
-   FOOTER SECTION
-================================ */
 
 .footer {
   position: relative;
