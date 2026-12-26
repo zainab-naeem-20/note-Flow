@@ -116,19 +116,177 @@
       <button class="feat-btn">Explore Your Creative Space →</button>
     </section>
 
-    <!-- contact and help page -->
-    <section>
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section">
+      <div class="contact-heading">
+        <span>💌 LET'S CONNECT</span>
+        <h1>We'd Love to <span>Hear From You!</span></h1>
+        <p>Have a question, suggestion, or just want to say hello?</p>
+      </div>
+
       <div class="cont-container">
-
+        <!-- Left Side -->
         <div class="cont-left">
+          <div class="contact-deco deco-one">✦</div>
+          <div class="contact-deco deco-two">♡</div>
 
+          <span class="cont-tag">✨ A LITTLE NOTE FOR US</span>
+
+          <h2>Every great idea starts with a little conversation.</h2>
+
+          <p>
+            We're always happy to hear from you! Whether you need help, have
+            feedback, or simply want to share your thoughts, our inbox is always
+            open. 💜
+          </p>
+
+          <div class="contact-details">
+            <div class="detail-item">
+              <div class="detail-icon email-icon">✉️</div>
+              <div>
+                <h4>Email Us</h4>
+                <p>hello@noteflow.com</p>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon support-icon">💬</div>
+              <div>
+                <h4>Need Help?</h4>
+                <p>We're here to help you!</p>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon heart-icon">💗</div>
+              <div>
+                <h4>Our Promise</h4>
+                <p>Your ideas always matter.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cont-bottom-text">
+            Made with creativity and a little sparkle ✨
+          </div>
         </div>
 
+        <!-- Right Side - Contact Form -->
         <div class="cont-right">
-          
+          <div class="form-heading">
+            <span>🌷 SAY HELLO</span>
+            <h2>Send Us a Message</h2>
+            <p>Fill in the little details below.</p>
+          </div>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input
+                type="text"
+                id="contactName"
+                placeholder="Enter your name..."
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input
+                type="email"
+                id="contactEmail"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <select id="contactSubject" required>
+                <option value="" disabled selected>Choose a topic</option>
+                <option>General Question</option>
+                <option>Technical Support</option>
+                <option>Feedback & Suggestions</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Your Message</label>
+              <textarea
+                id="contactMessage"
+                rows="4"
+                placeholder="Write your thoughts here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="send-btn">
+              Send Message <span>➜</span>
+            </button>
+
+            <p class="form-note">💜 Thank you for being a part of NoteFlow!</p>
+          </form>
         </div>
       </div>
     </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img
+              src="./Images/NoteFlow_ Colorful Thoughts in Motion.png"
+              alt="NoteFlow Logo"
+            />
+            <h2>NoteFlow<span>.</span></h2>
+          </div>
+
+          <p>
+            Your little creative space to capture thoughts, organize ideas, and
+            add a little color to everyday life. ✨
+          </p>
+
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Pinterest">📌</a>
+            <a href="#" aria-label="Email">✉️</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="#" id="footerHome">Home</a>
+          <a href="#feature">Features</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>Your Space</h3>
+          <a href="#">My Notes</a>
+          <a href="#">Favorites</a>
+          <a href="#">Categories</a>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Stay Inspired! 🌈</h3>
+          <p>Keep your creativity flowing with NoteFlow.</p>
+
+          <a href="#contact" class="footer-cta"> Let's Connect 💌 </a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p>© 2026 NoteFlow. All rights reserved.</p>
+        <p>Made with 💜 for your beautiful thoughts.</p>
+      </div>
+
+      <div class="footer-decoration">✦ ♡ ✧</div>
+    </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
